@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+    header{
+        width: 100%;
+        height: 10vh;
+        background-color: black;
+        display: flex;
+        align-items: center;
+        justify-content: space-around;
+        color: white;
+        cursor: pointer;
+        position: sticky;
+        top: 0px;
+        z-index: 1000;
+    }
+    #heading{
+        width: 40%;
+        display: flex;
+        justify-content: center;
+        gap: 30px;
+    }
+    #heading > p{
+        transition: color 2s linear;
+    }
+    #heading > p:hover{
+         color: yellow;
+    }
+    #btn{
+        background-color: transparent;
+        border: 1px solid gray;
+        padding: 10px 15px;
+        transition: background-color 3s  linear;
+        margin-right: 40px;
+    }
+    #btn:hover{
+        background-color: gray;
+    }
+    #p1{
+        color: yellow;
+    }
+    #rightdiv{
+        background-color: black;
+        color: white;
+        width: 7%;
+        height: 100vh;
+        transform: translateX(1330%);
+        overflow: hidden;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 70px;
+        position: fixed;
+        top: 10vh;
+    }
+    .socialbtn{
+        padding: 10px 15px;
+        border: 1px solid gray;
+        transform: rotate(90deg);
+        transition: background-color 3s,color 3s ;
+         cursor: pointer;
+    }
+    .socialbtn:hover{
+        background-color: yellow;
+        color:black
+    }
+    #main{
+        width: 94%;
+        position: relative;
+    }
+    #main >img{
+        width: 100%;
+        height: auto;
+    }
+    #text{
+        color: white;
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%,-50%);
+    }
+    #text>h2{
+        text-align: center;
+        font-size: 40px;
+        font-weight: 900;
+        line-height: 50px;
+    }
+    #text > button{
+        padding: 20px;
+        margin-top: 20px;
+        margin-left: 250px;   
+        background-color: yellow;
+        color: black; 
+        transition:  background-color 3s ease-in ,color 3s ease-out;
+    }
+    #text > button:hover{
+        background-color: white;
+        color: yellow;
+    }
+    #secondmain{
+        width: 93%;
+        height: 10vh;
+       display: flex;
+         flex-direction: row;
+         justify-content: center;
+    }
+    .divsection{
+        width: 93%;
+        height: 10vh;
+         position: relative;
+    }
+    .divsection > img{
+        width: 100%;
+        height: auto;
+    }
+    #bodyh2{
+        text-align: center;
+    }
+    #bodyp {
+        text-align: center;
+        color: yellow;
+    }
+    .overlay-text{
+        color: black;
+        width: 40px;
+        height: 33vh;
+        background: yellow;
+         text-align: center;
+         letter-spacing: 2px;
+         font-weight: bold;
+        position: absolute;
+        top: 0%;
+        left: 0%;
+      writing-mode: vertical-rl;
+      transition: all 1s ease;
+    }
+    .divsection:hover .overlay-text{
+        width: 100%;
+          writing-mode: horizontal-tb;   
+      font-size: 20px;
+    }
+    </style>
+</head>
+<body>
+    <header>
+         <h1>Pastel</h1>
+         <div id="heading">
+            <p id="p1">Home</p>
+            <p>About</p>
+            <p>Work</p>
+            <p>Services</p>
+            <p>Blog</p>
+            <p>Contact</p>
+         </div>
+        <p id="btn">+92 3102365571</p>
+    </header>
+    <div id="rightdiv">
+       <div class="socialbtn">Instagram</div>
+       <div class="socialbtn">Facebook</div>
+       <div class="socialbtn">Twitter</div>
+    </div>
+    <div id="main">
+        <img src="img/pariwat-srisuwan-gr0fQXh3Zis-unsplash.jpg" alt="">
+        <div id="text">
+            <h2>here's The Preview 0f Interior Design confrence 2019</h2>
+             <button>Learn more about this</button>
+        </div>
+    </div>
+    <p id="bodyp">About Company</p>
+        <h2 id="bodyh2">Some statistics that we want to show our viewers</h2>
+    <div id="secondmain">
+        
+        <div class="divsection">
+            <img src="img/jainath-ponnala-1X7E7AinTCI-unsplash.jpg" alt="">
+             <div class="overlay-text">Interior Structure</div>
+        </div>
+        <div class="divsection">
+            <img src="img/jainath-ponnala-1X7E7AinTCI-unsplash.jpg" alt="">
+            <div class="overlay-text">Interior Structure</div>
+        </div>
+        <div class="divsection">
+            <img src="img/jainath-ponnala-1X7E7AinTCI-unsplash.jpg" alt="">
+             <div class="overlay-text">Interior Structure</div>
+        </div>
+        <div class="divsection">
+            <img src="img/jainath-ponnala-1X7E7AinTCI-unsplash.jpg" alt="">
+              <div class="overlay-text">Interior Structure</div>
+        </div>
+    </div>
+</body>
+</html>
